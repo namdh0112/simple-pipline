@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run smoke test
-        run: ./tests/smoke-test.sh
+        run: ./test/smoke-test.sh
 
   build:
     name: Build deployment package
